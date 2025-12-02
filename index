@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>South Swell Surf Supply Co. — Merch</title>
+  <meta name="description" content="Merch ufficiale South Swell Surf Supply Co. T-shirt, felpe e cappellini. Made for surfers.">
+  <link rel="icon" href="/favicon.png">
+  <style>
+    /* Basic, clean responsive styling suitable for GitHub Pages (single file) */
+    :root{
+      --accent:#0f766e; /* teal */
+      --dark:#0b0b0b;
+      --muted:#f6f2ea;
+      --card-bg:#ffffff;
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(#fff,#f8f7f5);color:var(--dark);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:70px;height:70px;background:#eee;border-radius:8px;display:flex;justify-content:center;align-items:center;font-weight:700}
+    .nav{display:flex;gap:12px}
+    a.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:28px}
+    .hero-left h1{font-size:40px;margin:0 0 10px}
+    .hero-left p{margin:0 0 18px;color:#444}
+
+    /* Product card */
+    .card{background:var(--card-bg);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(10,10,10,0.06)}
+    .product-media{width:100%;height:420px;background:#ddd;border-radius:8px;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center}
+    .product-title{font-size:20px;margin:12px 0;font-weight:700}
+    .price{font-size:20px;color:var(--accent);font-weight:800}
+    .options{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+    select,input[type=radio]{padding:10px;border-radius:8px;border:1px solid #ddd}
+    .buy-row{display:flex;gap:12px;align-items:center;margin-top:14px}
+    .muted{color:#666;font-size:14px}
+
+    footer{margin-top:40px;padding-top:24px;border-top:1px solid #eee;color:#666;font-size:14px;display:flex;justify-content:space-between}
+
+    /* Mobile */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .product-media{height:320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">SS</div>
+        <div>
+          <div style="font-weight:800">South Swell Surf Supply Co.</div>
+          <div style="font-size:12px;color:#777">Sunshine Coast • Handcrafted vibes</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#product" class="btn">Shop</a>
+        <a href="https://www.instagram.com/southswellsurfboards_/" target="_blank" class="btn" style="background:#111">Instagram</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <h1>Merch ufficiale — limited drops</h1>
+        <p>Magliette, felpe e cappellini brandizzati South Swell. Sample disponibili: ordina un pezzo di prova con Tapstitch prima di lanciare la collezione.</p>
+        <div style="display:flex;gap:12px;margin-top:18px">
+          <a class="btn" href="#product">Acquista ora</a>
+          <a class="btn" href="#info" style="background:transparent;color:var(--accent);border:2px solid var(--accent)">Info ordini</a>
+        </div>
+      </div>
+
+      <div id="product" class="card">
+        <div id="media" class="product-media" style="background-image:url('A_logo_design_for_%22South_Swell_Surf_Supply_Co.%22_is.png')">
+          <!-- se vuoi usare immagine personale, sostituisci src con la tua -->
+        </div>
+        <div class="product-title">South Swell T‑Shirt — "Chopped Mid" style</div>
+        <div class="price">$39.00 AUD</div>
+
+        <div class="options">
+          <label class="muted">Taglia</label>
+          <select id="size">
+            <option>XS</option>
+            <option>S</option>
+            <option selected>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+          </select>
+
+          <label class="muted" style="margin-left:8px">Colore</label>
+          <select id="color">
+            <option>Black</option>
+            <option>White</option>
+            <option>Sand</option>
+            <option>Navy</option>
+          </select>
+        </div>
+
+        <div class="buy-row">
+          <!-- Questo bottone punta al link Tapstitch che hai fornito. Personalizza l'URL prima di pubblicare. -->
+          <a id="buyBtn" class="btn" href="https://podb.tapstitch.com/?productId=1444939832546758656&bsId=1217464206274830336" target="_blank">Compra su Tapstitch</a>
+          <div class="muted">Spedizione stimata: 7–14 giorni</div>
+        </div>
+
+        <div style="margin-top:14px;color:#444">Descrizione:<br>Maglietta 100% cotone, stampa frontale con logo "South Swell". Ordina un sample per verificare qualità e vestibilità.</div>
+      </div>
+    </main>
+
+    <section id="info" style="margin-top:32px;display:grid;grid-template-columns:1fr 320px;gap:24px">
+      <div class="card">
+        <h3>Come ordinare</h3>
+        <ol>
+          <li>Seleziona taglia e colore sulla pagina.</li>
+          <li>Clicca <strong>Compra su Tapstitch</strong> per aprire il prodotto (siamo in dropshipping / POD).</li>
+          <li>Ordina 1 sample per verificare materiale e stampa.</li>
+          <li>Se soddisfatto, procedi con quantità maggiori o attiva la vendita dal tuo shop.</li>
+        </ol>
+        <h4 style="margin-top:10px">Note tecniche per il fornitore</h4>
+        <ul>
+          <li>File: PNG trasparente 300 dpi (4500x5400px consigliati)</li>
+          <li>Colori: usa Pantone o chiedi sample per confronto</li>
+          <li>Ricamo: semplificare logo e aumentare spessore contorni</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h4>Contatti</h4>
+        <p>Email: <a href="mailto:info@southswellsurfboards.com">info@southswellsurfboards.com</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/southswellsurfboards_/" target="_blank">@southswellsurfboards_</a></p>
+        <h5 style="margin-top:8px">Deploy su GitHub Pages</h5>
+        <ol>
+          <li>Apri un repo su GitHub chiamato <code>south-swell-shop</code>.</li>
+          <li>Copia questo file come <code>index.html</code> nella root e pusha.</li>
+          <li>Imposta GitHub Pages su branch <code>main</code> / root — il sito sarà disponibile su <code>https://tuo-username.github.io/south-swell-shop</code>.</li>
+          <li>Sostituisci l'immagine di prodotto e l'URL Tapstitch con i tuoi assets prima di pubblicare.</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer>
+      <div>© South Swell Surf Supply Co. — Sunshine Coast</div>
+      <div>Made with ♥ — Ready for GitHub Pages</div>
+    </footer>
+  </div>
+
+  <script>
+    // Small client-side script to update buy link with selected options (non-binding)
+    const buyBtn = document.getElementById('buyBtn');
+    const size = document.getElementById('size');
+    const color = document.getElementById('color');
+
+    function updateBuyLink(){
+      // Nota: molti POD non accettano parametri prefilled via GET — qui semplicemente appendo query per tua comodità
+      const base = 'https://podb.tapstitch.com/?productId=1444939832546758656&bsId=1217464206274830336';
+      const params = new URLSearchParams({size: size.value, color: color.value});
+      buyBtn.href = base + '&' + params.toString();
+    }
+    size.addEventListener('change', updateBuyLink);
+    color.addEventListener('change', updateBuyLink);
+    updateBuyLink();
+  </script>
+</body>
+</html>
